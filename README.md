@@ -1,4 +1,4 @@
-Cybersecurity Student | Ethical Hacker | Developer | State Boxing Champion 🥊 | Founder @ SmartBano 🚀
+Cybersecurity Student | Ethical Hacker | Developer | State Boxing Champion 🥊 | Founder @ techbuddylabs.in 🚀
 
 
 
